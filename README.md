@@ -10,7 +10,7 @@ Bu araç **yalnızca izin aldığınız sistemlerde** kullanılabilir. İzinsiz 
 ## 🚀 Kurulum
 
 ```bash
-git clone https://github.com/kullanici/websec-scanner
+https://github.com/klchamza/websec_scenner.git
 cd websec-scanner
 
 pip install -r requirements.txt
